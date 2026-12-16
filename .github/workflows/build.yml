@@ -13,7 +13,7 @@ jobs:
   # Step 2: Build the samples
   build:
     name: Build
-    runs-on: macos-26
+    runs-on: macarm-macos-26
     strategy:
       fail-fast: false
       matrix:
